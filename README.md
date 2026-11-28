@@ -7,7 +7,7 @@ The goal of these labs is to bridge the gap between theoretical deep learning co
 
 ## Labs Directory
 
-|  &nbsp;&nbsp;Lab&nbsp;&nbsp;  | Topic | Concepts Covered | Tools Used | Status |
+|  &nbsp;&nbsp;&nbsp;Lab&nbsp;&nbsp;&nbsp;  | Topic | Concepts Covered | Tools Used | Status |
 | :---: | :--- | :--- | :--- | :---: |
 | **&nbsp;Lab 1&nbsp;** | [From a Single Neuron to a Layer](DeepLearning-Labs/Lab1/arti402_lab1_2240005715.ipynb) | Forward pass, Weights & Biases, Dot Product, Model Parameters Count | `Python`, `NumPy` | Completed |
 | **Lab 2** | [Activations, Loss, and How a Network Learns](DeepLearning-Labs/Lab2/arti402_lab2_2240005715.ipynb) | ReLU, Sigmoid, Softmax, Categorical Cross-Entropy, Gradient Descent, Backpropagation | `Python`, `NumPy`, `Matplotlib` | Completed |
