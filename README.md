@@ -7,7 +7,7 @@ The goal of these labs is to bridge the gap between theoretical deep learning co
 
 ## Labs Directory
 
-| Lab | Topic | Concepts Covered | Tools Used | Status |
+|  Lab  | Topic | Concepts Covered | Tools Used | Status |
 | :---: | :--- | :--- | :--- | :---: |
 | **Lab  1** | [From a Single Neuron to a Layer](DeepLearning-Labs/Lab1/arti402_lab1_2240005715.ipynb) | Forward pass, Weights & Biases, Dot Product, Model Parameters Count | `Python`, `NumPy` | Completed |
 | **Lab 2** | [Activations, Loss, and How a Network Learns](DeepLearning-Labs/Lab2/arti402_lab2_2240005715.ipynb) | ReLU, Sigmoid, Softmax, Categorical Cross-Entropy, Gradient Descent, Backpropagation | `Python`, `NumPy`, `Matplotlib` | Completed |
@@ -19,7 +19,7 @@ The goal of these labs is to bridge the gap between theoretical deep learning co
 | **Lab 8** | *PyTorch Training Loop (Reference)* | PyTorch Autograd, custom training loops, Tensors vs Arrays, DataLoaders, `nn.Module` | `Python`, `PyTorch` | Reference |
 | **Lab 9** | *Autoencoders (Reference)* | Unsupervised Representation Learning, Encoder/Decoder architecture, Denoising Autoencoders, Bottleneck Compression | `Python`, `PyTorch` | Reference |
 | **Lab 10** | [Attention: Letting the Network Look Back](DeepLearning-Labs/Lab10/ARTI402_Lab10_2240005715.ipynb) | Scaled Dot-Product Attention, Query-Key-Value (QKV), Self-Attention, Causal Masking | `Python`, `NumPy`, `Matplotlib` | Completed |
-| **Lab 11** | [Generative Models: VAEs and GANs](DeepLearning-Labs/Lab11/arti402_Lab11_2240005715.ipynb) | Variational Autoencoders (VAEs), Reparameterization Trick, KL Divergence, Posterior Collapse, Latent Space Interpolation, 1D GANs | `Python`, `NumPy`, `Scikit-Learn`, `Matplotlib` | Completed |
+| **Lab 11** | [Generative Models: VAEs and GANs](DeepLearning-Labs/Lab11/ARTI402_Lab11_2240005715.ipynb) | Variational Autoencoders (VAEs), Reparameterization Trick, KL Divergence, Posterior Collapse, Latent Space Interpolation, 1D GANs | `Python`, `NumPy`, `Scikit-Learn`, `Matplotlib` | Completed |
 
 ## Technologies & Tools
 
