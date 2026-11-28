@@ -19,7 +19,7 @@ The goal of these labs is to bridge the gap between theoretical deep learning co
 | **Lab 8** | *PyTorch Training Loop (Reference)* | PyTorch Autograd, custom training loops, Tensors vs Arrays, DataLoaders, `nn.Module` | `Python`, `PyTorch` | Reference |
 | **Lab 9** | *Autoencoders (Reference)* | Unsupervised Representation Learning, Encoder/Decoder architecture, Denoising Autoencoders, Bottleneck Compression | `Python`, `PyTorch` | Reference |
 | **Lab 10** | [Attention: Letting the Network Look Back](DeepLearning-Labs/Lab10/ARTI402_Lab10_2240005715.ipynb) | Scaled Dot-Product Attention, Query-Key-Value (QKV), Self-Attention, Causal Masking | `Python`, `NumPy`, `Matplotlib` | Completed |
-| **&nbsp;Lab 11&nbsp;&nbsp;** | [Generative Models: VAEs and GANs](DeepLearning-Labs/Lab11/ARTI402_Lab11_2240005715.ipynb) | Variational Autoencoders (VAEs), Reparameterization Trick, KL Divergence, Posterior Collapse, Latent Space Interpolation, 1D GANs | `Python`, `NumPy`, `Scikit-Learn`, `Matplotlib` | Completed |
+| **&nbsp;&nbsp;Lab 11&nbsp;&nbsp;** | [Generative Models: VAEs and GANs](DeepLearning-Labs/Lab11/ARTI402_Lab11_2240005715.ipynb) | Variational Autoencoders (VAEs), Reparameterization Trick, KL Divergence, Posterior Collapse, Latent Space Interpolation, 1D GANs | `Python`, `NumPy`, `Scikit-Learn`, `Matplotlib` | Completed |
 
 ## Technologies & Tools
 
